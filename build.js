@@ -232,7 +232,9 @@ for (const file of pages) {
   const galleryZla1 = slug === 'hole' ? buildGallery('hole/zla-1', 'Hůl zla s protipólem') : '';
   const galleryZla2 = slug === 'hole' ? buildGallery('hole/zla-2', 'Hůl zla s protipólem') : '';
   const galleryZla3 = slug === 'hole' ? buildGallery('hole/zla-3', 'Hůl zla s protipólem') : '';
-  const vars = { ...defaults, ...meta, gallery, poem, galleryPlatebniChoros, galleryMagnetickyChoros, galleryDiviznova, gallerySvedciSvatby, gallerySvedciSvatbyDetail, galleryZla1, galleryZla2, galleryZla3 };
+  // Ministerstvo hub: fotky z knihy jako samostatná galerie pod textem
+  const galleryMinisterstvoHub = slug === 'ministerstvo-hub' ? buildGallery('ministerstvo-hub/fotky', 'Ministerstvo hub') : '';
+  const vars = { ...defaults, ...meta, gallery, poem, galleryPlatebniChoros, galleryMagnetickyChoros, galleryDiviznova, gallerySvedciSvatby, gallerySvedciSvatbyDetail, galleryZla1, galleryZla2, galleryZla3, galleryMinisterstvoHub };
   // Stránky vyplněné přes /admin jako "jednoduché" (titulek/rok/odstavce
   // místo ručního HTML) nemají vlastní tělo — postaví se z front matteru.
   // Ruční HTML v souboru (bespoke stránky) má vždy přednost.

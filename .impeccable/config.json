@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "_partials/footer.html"
+        ],
+        "createdAt": "2026-12-28T07:10:02.438Z",
+        "reason": "lightbox__img empty src is the JS-populated template placeholder, not a real broken image; present site-wide across every page, predates this session"
+      }
+    ]
+  }
+}
